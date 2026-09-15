@@ -1,9 +1,10 @@
 Welcome to the Court-K282 wiki!
 
-# Kingdom Court K151
+# Kingdom Court K282
 
 * [Welcome to the Total Battle Kingdom 282 Wiki!](https://github.com/NyxDarkher/TB-K282/wiki)
 * [Latest Official Edition of ROE](https://github.com/NyxDarkher/TB-K282/wiki/K282-Rules-of-Engagement-(RoE))
+* [Active Judges of Kingdom 282]()
 
 # Code of Conduct for Tribunal Judges
 
