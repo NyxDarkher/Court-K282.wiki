@@ -20,7 +20,7 @@ The judges of Kingdom 282 are selected for their integrity, impartiality, and de
 --------------------
 
 ### All the Judges who have served the Kingdom 282
-This section honors the dedication and hard work of every judge who has contributed to maintaining justice and order within Kingdom 151. These individuals have selflessly devoted their time and effort to ensuring fair decisions and upholding the values that make our kingdom strong. Their commitment to the tribunal has played a crucial role in the growth and stability of our community. We salute all the judges who have served with integrity, wisdom, and fairness. Thank you for your invaluable contributions to Kingdom 282!
+This section honors the dedication and hard work of every judge who has contributed to maintaining justice and order within Kingdom 282. These individuals have selflessly devoted their time and effort to ensuring fair decisions and upholding the values that make our kingdom strong. Their commitment to the tribunal has played a crucial role in the growth and stability of our community. We salute all the judges who have served with integrity, wisdom, and fairness. Thank you for your invaluable contributions to Kingdom 282!
 
 * [TAG] NAME;
 * [TAG] NAME;
