@@ -24,4 +24,7 @@ This is the official Wiki homepage for the Kingdom Court K282 in Total Battle. H
 
 >This page lists the active and serving judges of the Kingdom 282 court. It includes their in-game names, roles, and contact methods (where applicable). Check here if you need to file a complaint, ask questions about rulings, or request an official decision.
 
+* [Code of Conduct for Tribunal Judges](https://github.com/NyxDarkher/Court-K282/wiki/Code-of-Conduct-for-Tribunal-Judges)
+
+>This page outlines the standards of conduct, duties, and ethical expectations for all Tribunal Judges serving in Kingdom 282. Judges act on behalf of the King and the King's Court, and their decisions are non-negotiable — which means their integrity, impartiality, and discipline are essential to maintaining trust in the kingdom's justice system.
 
