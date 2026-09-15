@@ -4,6 +4,14 @@ Welcome to the Court-K282 wiki!
 
 This is the official Wiki homepage for the Kingdom Court K282 in Total Battle. Here you'll find the main index with links to all important sections: the case registry, the Rules of Engagement (ROE), and the list of active judges. Use this hub to quickly find your way around and access the document you need.
 
+Official Chats:
+* 282[RoE]ViolationS 
+>(Diplomats only)
+* [COURT]282[PUBLIC]
+>Public Court Chat
+* [OUTLAWS] of [282]
+>Outlaw Information
+
 * [Welcome to the Total Battle Kingdom 282 Wiki!](https://github.com/NyxDarkher/TB-K282/wiki);
 
 >The central hub for everything related to the Total Battle Kingdom 282. This wiki is maintained by the kingdom's leadership and community to keep all members informed and organized. Here you'll find links to our key resources, including the Court Wiki, kingdom guidelines, announcements, and other important documentation. Whether you're a new member or a veteran, start here to find your way around.
