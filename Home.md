@@ -12,6 +12,12 @@ This is the official Wiki homepage for the Kingdom Court K282 in Total Battle. H
 
 >This page contains the official record of all cases judged or currently in progress at the Kingdom 282 court. Each entry includes the parties involved, the charge, the verdict, and the penalty applied (if any). Check here to review the history of disputes and judicial decisions in the kingdom.
 
+* [List of Outlaws] (https://github.com/NyxDarkher/Court-K282/wiki/List-of-Outlaws);
+
+>This page contains the official list of individuals and clans currently marked as Outlaws in Kingdom 282. Outlaws are players or clans that have consistently broken the Rules of Engagement (ROE) or refused to comply with an order from the King or the King's Court.
+
+Outlaws are not protected by the ROE — meaning they can be attacked freely by any player in K282 without consequence.
+
 * [Latest Official Edition of ROE](https://github.com/NyxDarkher/TB-K282/wiki/K282-Rules-of-Engagement-(RoE));
 
 >This page presents the most recent and official version of the Rules of Engagement (ROE) for Kingdom 282. It defines combat rules, permitted and prohibited conduct, and the consequences for violations. It is mandatory reading for all kingdom members — always make sure you are consulting the current edition.
