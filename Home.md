@@ -4,7 +4,7 @@ Welcome to the Court-K282 wiki!
 
 This is the official Wiki homepage for the Kingdom Court K282 in Total Battle. Here you'll find the main index with links to all important sections: the case registry, the Rules of Engagement (ROE), and the list of active judges. Use this hub to quickly find your way around and access the document you need.
 
-Official Chats:
+**Official Chats**:
 * 282[RoE]ViolationS 
 >(Diplomats only)
 * [COURT]282[PUBLIC]
