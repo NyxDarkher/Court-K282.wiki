@@ -2,9 +2,19 @@ Welcome to the Court-K282 wiki!
 
 # Kingdom Court K282
 
+This is the official Wiki homepage for the Kingdom Court K282 in Total Battle. Here you'll find the main index with links to all important sections: the case registry, the Rules of Engagement (ROE), and the list of active judges. Use this hub to quickly find your way around and access the document you need.
+
 * [Welcome to the Total Battle Kingdom 282 Wiki!](https://github.com/NyxDarkher/TB-K282/wiki);
 * [Court Case Registry](https://github.com/NyxDarkher/Court-K282/wiki/Court-Case-Registry);
+
+>This page contains the official record of all cases judged or currently in progress at the Kingdom 282 court. Each entry includes the parties involved, the charge, the verdict, and the penalty applied (if any). Check here to review the history of disputes and judicial decisions in the kingdom.
+
 * [Latest Official Edition of ROE](https://github.com/NyxDarkher/TB-K282/wiki/K282-Rules-of-Engagement-(RoE));
+
+>This page presents the most recent and official version of the Rules of Engagement (ROE) for Kingdom 282. It defines combat rules, permitted and prohibited conduct, and the consequences for violations. It is mandatory reading for all kingdom members — always make sure you are consulting the current edition.
+
 * [Active Judges of Kingdom 282](https://github.com/NyxDarkher/Court-K282/wiki/Active-Judges-K282);
+
+>This page lists the active and serving judges of the Kingdom 282 court. It includes their in-game names, roles, and contact methods (where applicable). Check here if you need to file a complaint, ask questions about rulings, or request an official decision.
 
 
